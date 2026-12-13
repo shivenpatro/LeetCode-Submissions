@@ -145,6 +145,7 @@ Automatically synced LeetCode solutions using LeetHub 3.0.
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2409-count-days-spent-together/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
