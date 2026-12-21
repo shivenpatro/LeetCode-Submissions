@@ -119,6 +119,7 @@ Automatically synced LeetCode solutions using LeetHub 3.0.
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -150,6 +151,7 @@ Automatically synced LeetCode solutions using LeetHub 3.0.
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2409-count-days-spent-together/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shivenpatro/LeetCode-Submissions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
